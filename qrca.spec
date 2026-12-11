@@ -26,6 +26,7 @@ BuildRequires:	cmake(KF6Service)
 BuildRequires:	cmake(KF6KIO)
 BuildRequires:	cmake(KF6Crash)
 BuildRequires:	cmake(KF6DBusAddons)
+BuildRequires:	cmake(KF6Purpose)
 BuildRequires:	cmake(KF6NetworkManagerQt)
 BuildRequires:	cmake(KF6KirigamiAddons)
 
